@@ -134,7 +134,7 @@
 
 <script>
     // ضع رقم واتسابك هنا مكان الأصفار (مع مفتاح السودان 249 وبدون علامة +)
-    const myWhatsApp = "249000000000";
+    const myWhatsApp = "249964383253";
 
     function sendAd() {
         const name = document.getElementById("pName").value;
